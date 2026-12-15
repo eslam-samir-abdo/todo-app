@@ -1,16 +1,38 @@
-# React + Vite
+# My Tasks — قايمة مهام بـ React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+مشروع صغير (Mini Project 03) من كورس React Level 2: قايمة مهام بسيطة بـ React و useState، من غير أي مكتبات زيادة.
 
-Currently, two official plugins are available:
+## المميزات
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- إضافة مهمة جديدة، ولو الحقل فاضي مفيش حاجة بتتضاف.
+- تعليم المهمة إنها خلصت من الـ checkbox، والكلام بيجيله خط.
+- حذف أي مهمة بزرار ✕.
+- فلتر بثلاث أزرار: All / Active / Done، وكل زرار جنبه عدد المهام بتاعته.
+- تحت القايمة عدد المهام اللي لسه ما خلصتش (tasks left).
+- زرار Clear completed بيمسح كل المهام اللي خلصت مرة واحدة.
+- لو مفيش مهام بتظهر رسالة "No tasks yet 🎉".
 
-## React Compiler
+## التشغيل
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+بعدها افتح الرابط اللي Vite بيطبعه، عادة http://localhost:5173.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## الـ lint
+
+```
+npm run lint
+```
+
+## الملفات
+
+- `src/main.jsx` — بيشغل التطبيق ويرسم `App` جوه `root`.
+- `src/App.jsx` — الأب: فيه state المهام والفلتر، ودوال الإضافة والحذف والتغيير ومسح اللي خلص.
+- `src/App.css` — تنسيق الصفحة والقايمة والأزرار.
+- `src/components/TodoForm.jsx` — حقل كتابة المهمة وزرار Add.
+- `src/components/FilterTabs.jsx` — أزرار All / Active / Done مع الأعداد.
+- `src/components/TodoList.jsx` — بيرسم قايمة المهام، ولو مفيش مهام بيظهر الرسالة.
+- `src/components/TodoItem.jsx` — مهمة واحدة: الـ checkbox والكلام وزرار الحذف.
