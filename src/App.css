@@ -1,0 +1,146 @@
+body {
+  margin: 0;
+  background-color: #eef1f7;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.app {
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.app h1 {
+  margin: 0;
+  font-size: 24px;
+  color: #1f2937;
+}
+
+.subtitle {
+  margin: 6px 0 20px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.todo-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.todo-form input {
+  flex: 1;
+  padding: 10px 12px;
+  font-size: 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+
+.todo-form button {
+  padding: 10px 18px;
+  font-size: 15px;
+  color: #ffffff;
+  background-color: #4f46e5;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.tab {
+  padding: 6px 12px;
+  font-size: 14px;
+  color: #4b5563;
+  background-color: #f3f4f6;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.tab.active {
+  color: #ffffff;
+  background-color: #4f46e5;
+}
+
+.todo-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eef1f7;
+}
+
+.todo-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.todo-label input {
+  width: 18px;
+  height: 18px;
+}
+
+.todo-title {
+  font-size: 15px;
+  color: #1f2937;
+}
+
+.todo-title.done {
+  color: #9ca3af;
+  text-decoration: line-through;
+}
+
+.delete-button {
+  padding: 2px 8px;
+  font-size: 14px;
+  color: #ef4444;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.empty {
+  padding: 20px 0;
+  text-align: center;
+  font-size: 15px;
+  color: #6b7280;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+
+.left-count {
+  margin: 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.clear-button {
+  padding: 6px 12px;
+  font-size: 14px;
+  color: #4b5563;
+  background-color: #f3f4f6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
